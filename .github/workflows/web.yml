@@ -1,4 +1,8 @@
 # Builds the browser (Emscripten/WebAssembly) version and publishes it to GitHub Pages.
+#
+# The engine (cataclysm-tiles.js/.wasm) only depends on src/, pch/ and the Makefile.
+# Linking it takes ~2 hours, so it is cached by those inputs: pushes that only change
+# game data (data/, gfx/, keybindings...) skip straight to packaging and deploy in minutes.
 name: Build and deploy web version
 
 on:
@@ -8,12 +12,19 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
 concurrency:
   group: web-build
   cancel-in-progress: true
+
+env:
+  # First successful build, made before the engine cache existed. Its Pages artifact
+  # holds an engine built from exactly these inputs, so it can be reused once.
+  SEED_RUN: "46712889543"
+  SEED_KEY: wasm-3bad25e33aa6de214de4a113de5b21090be0794c-22a31579fbec0895245ee162a9807043cae9a81f-0133ee2996e58482b46c2d6a4d3beb0b6585c4f0
 
 jobs:
   build:
@@ -29,6 +40,41 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Engine cache key
+        id: key
+        run: |
+          echo "key=wasm-$(git rev-parse HEAD:src)-$(git rev-parse HEAD:Makefile)-$(git rev-parse HEAD:pch)" >> "$GITHUB_OUTPUT"
+
+      - name: Restore built engine
+        id: engine
+        uses: actions/cache/restore@v4
+        with:
+          path: engine
+          key: ${{ steps.key.outputs.key }}
+
+      - name: Reuse engine from the first build
+        id: seed
+        if: steps.engine.outputs.cache-hit != 'true' && steps.key.outputs.key == env.SEED_KEY
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "$SEED_RUN" -R "$GITHUB_REPOSITORY" -n github-pages -D seed
+          mkdir -p engine
+          tar -xf seed/artifact.tar -C engine --wildcards '*cataclysm-tiles.js' '*cataclysm-tiles.wasm'
+          find engine -mindepth 2 -type f -exec mv -t engine {} +
+          ls -la engine
+          test -s engine/cataclysm-tiles.wasm
+
+      - name: Decide whether the engine needs building
+        id: plan
+        run: |
+          if [ "${{ steps.engine.outputs.cache-hit }}" = "true" ] || [ "${{ steps.seed.outcome }}" = "success" ]; then
+            echo "build=false" >> "$GITHUB_OUTPUT"; echo "Engine unchanged, reusing it."
+          else
+            echo "build=true" >> "$GITHUB_OUTPUT"; echo "Engine code changed, building it."
+          fi
+
       - name: Install ccache and jq
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ccache jq
 
@@ -38,13 +84,16 @@ jobs:
           actions-cache-folder: emsdk-cache
 
       - name: Restore compiler cache
+        if: steps.plan.outputs.build == 'true'
         uses: actions/cache/restore@v4
         with:
           path: .ccache
           key: ccache-web-${{ github.run_id }}
           restore-keys: ccache-web-
 
-      - name: Compile (keep going on errors so one run shows all of them)
+      - name: Compile and link (keep going on errors so one run shows all of them)
+        id: compile
+        if: steps.plan.outputs.build == 'true'
         run: |
           set -o pipefail
           ccache --zero-stats
@@ -53,16 +102,25 @@ jobs:
             TESTS=0 RUNTESTS=0 RELEASE=1 LINTJSON=0 ASTYLE=0 \
             cataclysm-tiles.js 2>&1 | tee build.log
           ccache --show-stats
+          mkdir -p engine
+          cp cataclysm-tiles.js cataclysm-tiles.wasm engine/
 
       - name: Save compiler cache (also on failure, so the next run is faster)
-        if: always()
+        if: always() && steps.compile.outcome != 'skipped'
         uses: actions/cache/save@v4
         with:
           path: .ccache
           key: ccache-web-${{ github.run_id }}
 
+      - name: Save built engine
+        if: success() && steps.engine.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: engine
+          key: ${{ steps.key.outputs.key }}
+
       - name: Summarize compile errors
-        if: failure()
+        if: failure() && steps.compile.outcome == 'failure'
         run: |
           {
             echo '## Compile errors'
@@ -73,7 +131,7 @@ jobs:
           grep -E -A4 "error:" build.log | head -400 > errors.txt || true
 
       - name: Upload build log
-        if: always()
+        if: always() && steps.compile.outcome != 'skipped'
         uses: actions/upload-artifact@v4
         with:
           name: build-log
@@ -83,7 +141,9 @@ jobs:
           if-no-files-found: ignore
 
       - name: Assemble web bundle
-        run: ./build-scripts/prepare-web.sh
+        run: |
+          cp engine/cataclysm-tiles.js engine/cataclysm-tiles.wasm .
+          ./build-scripts/prepare-web.sh
 
       - uses: actions/configure-pages@v5
 
