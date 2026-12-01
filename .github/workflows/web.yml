@@ -1,0 +1,102 @@
+# Builds the browser (Emscripten/WebAssembly) version and publishes it to GitHub Pages.
+name: Build and deploy web version
+
+on:
+  push:
+    branches: [web]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: web-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      EM_VERSION: 3.1.51
+      # emcc runs "ccache clang++ ..." so the cache works with stock ccache.
+      EM_COMPILER_WRAPPER: ccache
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+      CCACHE_MAXSIZE: 3G
+      CCACHE_SLOPPINESS: pch_defines,time_macros,include_file_ctime,include_file_mtime
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ccache and jq
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ccache jq
+
+      - uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: ${{ env.EM_VERSION }}
+          actions-cache-folder: emsdk-cache
+
+      - name: Restore compiler cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .ccache
+          key: ccache-web-${{ github.run_id }}
+          restore-keys: ccache-web-
+
+      - name: Compile (keep going on errors so one run shows all of them)
+        run: |
+          set -o pipefail
+          ccache --zero-stats
+          emcc --version | head -1
+          make -k -j"$(nproc)" NATIVE=emscripten BACKTRACE=0 TILES=1 SOUND=0 \
+            TESTS=0 RUNTESTS=0 RELEASE=1 LINTJSON=0 ASTYLE=0 \
+            cataclysm-tiles.js 2>&1 | tee build.log
+          ccache --show-stats
+
+      - name: Save compiler cache (also on failure, so the next run is faster)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .ccache
+          key: ccache-web-${{ github.run_id }}
+
+      - name: Summarize compile errors
+        if: failure()
+        run: |
+          {
+            echo '## Compile errors'
+            echo '```'
+            grep -E "error:|Error |undefined symbol" build.log | sort -u | head -150
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          grep -E -A4 "error:" build.log | head -400 > errors.txt || true
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: |
+            build.log
+            errors.txt
+          if-no-files-found: ignore
+
+      - name: Assemble web bundle
+        run: ./build-scripts/prepare-web.sh
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
