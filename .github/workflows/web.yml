@@ -22,7 +22,7 @@ jobs:
     env:
       EM_VERSION: 3.1.51
       # emcc runs "ccache clang++ ..." so the cache works with stock ccache.
-      EM_COMPILER_WRAPPER: ccache
+      EM_COMPILER_WRAPPER: /usr/bin/ccache
       CCACHE_DIR: ${{ github.workspace }}/.ccache
       CCACHE_MAXSIZE: 3G
       CCACHE_SLOPPINESS: pch_defines,time_macros,include_file_ctime,include_file_mtime
