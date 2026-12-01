@@ -86,12 +86,94 @@
   },
   {
     "type": "keybinding",
+    "id": "UP",
+    "category": "DEFAULTMODE",
+    "name": "Pan up",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "w" },
+      { "input_method": "keyboard_any", "key": "UP" },
+      { "input_method": "keyboard_any", "key": "8" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_8" },
+      { "input_method": "gamepad", "key": "JOY_UP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "UP",
+    "category": "LOOK",
+    "name": "Pan up",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "w" },
+      { "input_method": "keyboard_any", "key": "UP" },
+      { "input_method": "keyboard_any", "key": "8" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_8" },
+      { "input_method": "gamepad", "key": "JOY_UP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "UP",
+    "category": "TARGET",
+    "name": "Pan up",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "w" },
+      { "input_method": "keyboard_any", "key": "UP" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_8" },
+      { "input_method": "gamepad", "key": "JOY_UP" }
+    ]
+  },
+  {
+    "type": "keybinding",
     "id": "DOWN",
     "name": "Pan down",
     "bindings": [
       { "input_method": "keyboard_any", "key": "j" },
       { "input_method": "keyboard_any", "key": "DOWN" },
       { "input_method": "keyboard_any", "key": "2" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_2" },
+      { "input_method": "gamepad", "key": "JOY_DOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "DOWN",
+    "category": "DEFAULTMODE",
+    "name": "Pan down",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "s" },
+      { "input_method": "keyboard_any", "key": "DOWN" },
+      { "input_method": "keyboard_any", "key": "2" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_2" },
+      { "input_method": "gamepad", "key": "JOY_DOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "DOWN",
+    "category": "LOOK",
+    "name": "Pan down",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "s" },
+      { "input_method": "keyboard_any", "key": "DOWN" },
+      { "input_method": "keyboard_any", "key": "2" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_2" },
+      { "input_method": "gamepad", "key": "JOY_DOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "DOWN",
+    "category": "TARGET",
+    "name": "Pan down",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "s" },
+      { "input_method": "keyboard_any", "key": "DOWN" },
       { "input_method": "keyboard_code", "key": "KEYPAD_2" },
       { "input_method": "gamepad", "key": "JOY_DOWN" }
     ]
@@ -110,12 +192,94 @@
   },
   {
     "type": "keybinding",
+    "id": "LEFT",
+    "category": "DEFAULTMODE",
+    "name": "Pan left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "a" },
+      { "input_method": "keyboard_any", "key": "LEFT" },
+      { "input_method": "keyboard_any", "key": "4" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_4" },
+      { "input_method": "gamepad", "key": "JOY_LEFT" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFT",
+    "category": "LOOK",
+    "name": "Pan left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "a" },
+      { "input_method": "keyboard_any", "key": "LEFT" },
+      { "input_method": "keyboard_any", "key": "4" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_4" },
+      { "input_method": "gamepad", "key": "JOY_LEFT" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFT",
+    "category": "TARGET",
+    "name": "Pan left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "a" },
+      { "input_method": "keyboard_any", "key": "LEFT" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_4" },
+      { "input_method": "gamepad", "key": "JOY_LEFT" }
+    ]
+  },
+  {
+    "type": "keybinding",
     "id": "RIGHT",
     "name": "Pan right",
     "bindings": [
       { "input_method": "keyboard_any", "key": "l" },
       { "input_method": "keyboard_any", "key": "RIGHT" },
       { "input_method": "keyboard_any", "key": "6" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_6" },
+      { "input_method": "gamepad", "key": "JOY_RIGHT" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHT",
+    "category": "DEFAULTMODE",
+    "name": "Pan right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "d" },
+      { "input_method": "keyboard_any", "key": "RIGHT" },
+      { "input_method": "keyboard_any", "key": "6" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_6" },
+      { "input_method": "gamepad", "key": "JOY_RIGHT" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHT",
+    "category": "LOOK",
+    "name": "Pan right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "d" },
+      { "input_method": "keyboard_any", "key": "RIGHT" },
+      { "input_method": "keyboard_any", "key": "6" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_6" },
+      { "input_method": "gamepad", "key": "JOY_RIGHT" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHT",
+    "category": "TARGET",
+    "name": "Pan right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "d" },
+      { "input_method": "keyboard_any", "key": "RIGHT" },
       { "input_method": "keyboard_code", "key": "KEYPAD_6" },
       { "input_method": "gamepad", "key": "JOY_RIGHT" }
     ]
@@ -133,11 +297,87 @@
   },
   {
     "type": "keybinding",
+    "id": "LEFTUP",
+    "category": "DEFAULTMODE",
+    "name": "Pan up-left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "q" },
+      { "input_method": "keyboard_any", "key": "7" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_7" },
+      { "input_method": "gamepad", "key": "JOY_LEFTUP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFTUP",
+    "category": "LOOK",
+    "name": "Pan up-left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "q" },
+      { "input_method": "keyboard_any", "key": "7" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_7" },
+      { "input_method": "gamepad", "key": "JOY_LEFTUP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFTUP",
+    "category": "TARGET",
+    "name": "Pan up-left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "q" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_7" },
+      { "input_method": "gamepad", "key": "JOY_LEFTUP" }
+    ]
+  },
+  {
+    "type": "keybinding",
     "id": "RIGHTUP",
     "name": "Pan up-right",
     "bindings": [
       { "input_method": "keyboard_any", "key": "u" },
       { "input_method": "keyboard_any", "key": "9" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_9" },
+      { "input_method": "gamepad", "key": "JOY_RIGHTUP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHTUP",
+    "category": "DEFAULTMODE",
+    "name": "Pan up-right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "e" },
+      { "input_method": "keyboard_any", "key": "9" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_9" },
+      { "input_method": "gamepad", "key": "JOY_RIGHTUP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHTUP",
+    "category": "LOOK",
+    "name": "Pan up-right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "e" },
+      { "input_method": "keyboard_any", "key": "9" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_9" },
+      { "input_method": "gamepad", "key": "JOY_RIGHTUP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHTUP",
+    "category": "TARGET",
+    "name": "Pan up-right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "e" },
       { "input_method": "keyboard_code", "key": "KEYPAD_9" },
       { "input_method": "gamepad", "key": "JOY_RIGHTUP" }
     ]
@@ -155,11 +395,87 @@
   },
   {
     "type": "keybinding",
+    "id": "LEFTDOWN",
+    "category": "DEFAULTMODE",
+    "name": "Pan down-left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "z" },
+      { "input_method": "keyboard_any", "key": "1" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_1" },
+      { "input_method": "gamepad", "key": "JOY_LEFTDOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFTDOWN",
+    "category": "LOOK",
+    "name": "Pan down-left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "z" },
+      { "input_method": "keyboard_any", "key": "1" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_1" },
+      { "input_method": "gamepad", "key": "JOY_LEFTDOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFTDOWN",
+    "category": "TARGET",
+    "name": "Pan down-left",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "z" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_1" },
+      { "input_method": "gamepad", "key": "JOY_LEFTDOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
     "id": "RIGHTDOWN",
     "name": "Pan down-right",
     "bindings": [
       { "input_method": "keyboard_any", "key": "n" },
       { "input_method": "keyboard_any", "key": "3" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_3" },
+      { "input_method": "gamepad", "key": "JOY_RIGHTDOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHTDOWN",
+    "category": "DEFAULTMODE",
+    "name": "Pan down-right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "c" },
+      { "input_method": "keyboard_any", "key": "3" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_3" },
+      { "input_method": "gamepad", "key": "JOY_RIGHTDOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHTDOWN",
+    "category": "LOOK",
+    "name": "Pan down-right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "c" },
+      { "input_method": "keyboard_any", "key": "3" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_3" },
+      { "input_method": "gamepad", "key": "JOY_RIGHTDOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHTDOWN",
+    "category": "TARGET",
+    "name": "Pan down-right",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "c" },
       { "input_method": "keyboard_code", "key": "KEYPAD_3" },
       { "input_method": "gamepad", "key": "JOY_RIGHTDOWN" }
     ]
@@ -1339,6 +1655,45 @@
   },
   {
     "type": "keybinding",
+    "id": "QUIT",
+    "category": "DEFAULTMODE",
+    "name": "Exit screen",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "ESC" },
+      { "input_method": "keyboard_char", "key": "Q" },
+      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
+      { "input_method": "keyboard_any", "key": "SPACE" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "QUIT",
+    "category": "LOOK",
+    "name": "Exit screen",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "ESC" },
+      { "input_method": "keyboard_char", "key": "Q" },
+      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
+      { "input_method": "keyboard_any", "key": "SPACE" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "QUIT",
+    "category": "TARGET",
+    "name": "Exit screen",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "ESC" },
+      { "input_method": "keyboard_char", "key": "Q" },
+      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
+      { "input_method": "keyboard_any", "key": "SPACE" }
+    ]
+  },
+  {
+    "type": "keybinding",
     "id": "CHOOSE_DESTINATION",
     "name": "Choose destination",
     "bindings": [ { "input_method": "keyboard_char", "key": "W" }, { "input_method": "keyboard_code", "key": "w", "mod": [ "shift" ] } ]
@@ -1414,21 +1769,24 @@
     "id": "AIMED_SHOT",
     "category": "TARGET",
     "name": "Aimed shot",
-    "bindings": [ { "input_method": "keyboard_any", "key": "a" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "1" } ]
   },
   {
     "type": "keybinding",
     "id": "CAREFUL_SHOT",
     "category": "TARGET",
     "name": "Careful shot",
-    "bindings": [ { "input_method": "keyboard_any", "key": "c" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "2" } ]
   },
   {
     "type": "keybinding",
     "id": "PRECISE_SHOT",
     "category": "TARGET",
     "name": "Precise shot",
-    "bindings": [ { "input_method": "keyboard_any", "key": "p" } ]
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "3" },
+      { "input_method": "keyboard_any", "key": "p" }
+    ]
   },
   {
     "type": "keybinding",
@@ -1443,7 +1801,6 @@
     "category": "TARGET",
     "name": "Switch firing modes",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "s" },
       { "input_method": "keyboard_char", "key": "F" },
       { "input_method": "keyboard_code", "key": "f", "mod": [ "shift" ] }
     ]
@@ -1547,9 +1904,29 @@
   },
   {
     "type": "keybinding",
+    "id": "EXTENDED_DESCRIPTION",
+    "category": "LOOK",
+    "name": "Show extended description",
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "E" },
+      { "input_method": "keyboard_code", "key": "e", "mod": [ "shift" ] }
+    ]
+  },
+  {
+    "type": "keybinding",
     "id": "CHANGE_MONSTER_NAME",
     "name": "Change monster name",
     "bindings": [ { "input_method": "keyboard_any", "key": "c" } ]
+  },
+  {
+    "type": "keybinding",
+    "id": "CHANGE_MONSTER_NAME",
+    "category": "LOOK",
+    "name": "Change monster name",
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "N" },
+      { "input_method": "keyboard_code", "key": "n", "mod": [ "shift" ] }
+    ]
   },
   {
     "type": "keybinding",
@@ -2393,28 +2770,31 @@
     "name": "Close door",
     "category": "DEFAULTMODE",
     "id": "close",
-    "bindings": [ { "input_method": "keyboard_any", "key": "c" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "j" } ]
   },
   {
     "type": "keybinding",
     "name": "Smash nearby terrain",
     "category": "DEFAULTMODE",
     "id": "smash",
-    "bindings": [ { "input_method": "keyboard_any", "key": "s" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "k" } ]
   },
   {
     "type": "keybinding",
     "name": "Examine nearby terrain or furniture",
     "category": "DEFAULTMODE",
     "id": "examine",
-    "bindings": [ { "input_method": "keyboard_any", "key": "e" } ]
+    "bindings": [  ]
   },
   {
     "type": "keybinding",
     "name": "Examine nearby terrain, furniture, and items",
     "category": "DEFAULTMODE",
     "id": "examine_and_pickup",
-    "bindings": [ { "input_method": "gamepad", "key": "JOY_2" } ]
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "SPACE" },
+      { "input_method": "gamepad", "key": "JOY_2" }
+    ]
   },
   {
     "type": "keybinding",
@@ -2541,7 +2921,7 @@
     "name": "Use item",
     "category": "DEFAULTMODE",
     "id": "apply",
-    "bindings": [ { "input_method": "keyboard_any", "key": "a" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "u" } ]
   },
   {
     "type": "keybinding",
@@ -2589,7 +2969,7 @@
     "name": "Wield",
     "category": "DEFAULTMODE",
     "id": "wield",
-    "bindings": [ { "input_method": "keyboard_any", "key": "w" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "h" } ]
   },
   {
     "type": "keybinding",
@@ -2676,7 +3056,7 @@
     "name": "Drop item",
     "category": "DEFAULTMODE",
     "id": "drop",
-    "bindings": [ { "input_method": "keyboard_any", "key": "d" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "l" } ]
   },
   {
     "type": "keybinding",
@@ -2901,6 +3281,30 @@
     "name": "Zoom in",
     "id": "zoom_in",
     "bindings": [ { "input_method": "keyboard_any", "key": "z" }, { "input_method": "gamepad", "key": "JOY_30" } ]
+  },
+  {
+    "type": "keybinding",
+    "id": "zoom_in",
+    "category": "DEFAULTMODE",
+    "name": "Zoom in",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [ { "input_method": "gamepad", "key": "JOY_30" } ]
+  },
+  {
+    "type": "keybinding",
+    "id": "zoom_in",
+    "category": "LOOK",
+    "name": "Zoom in",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [ { "input_method": "gamepad", "key": "JOY_30" } ]
+  },
+  {
+    "type": "keybinding",
+    "id": "zoom_in",
+    "category": "TARGET",
+    "name": "Zoom in",
+    "//": "WASD + QEZC movement scheme (web fork).",
+    "bindings": [ { "input_method": "gamepad", "key": "JOY_30" } ]
   },
   {
     "type": "keybinding",
