@@ -5,7 +5,6 @@
     "name": "Pan up",
     "bindings": [
       { "input_method": "keyboard_any", "key": "UP" },
-      { "input_method": "keyboard_any", "key": "8" },
       { "input_method": "keyboard_code", "key": "KEYPAD_8" }
     ]
   },
@@ -15,7 +14,6 @@
     "name": "Pan down",
     "bindings": [
       { "input_method": "keyboard_any", "key": "DOWN" },
-      { "input_method": "keyboard_any", "key": "2" },
       { "input_method": "keyboard_code", "key": "KEYPAD_2" }
     ]
   },
@@ -25,7 +23,6 @@
     "name": "Pan left",
     "bindings": [
       { "input_method": "keyboard_any", "key": "LEFT" },
-      { "input_method": "keyboard_any", "key": "4" },
       { "input_method": "keyboard_code", "key": "KEYPAD_4" }
     ]
   },
@@ -35,7 +32,6 @@
     "name": "Pan right",
     "bindings": [
       { "input_method": "keyboard_any", "key": "RIGHT" },
-      { "input_method": "keyboard_any", "key": "6" },
       { "input_method": "keyboard_code", "key": "KEYPAD_6" }
     ]
   },
@@ -77,9 +73,7 @@
     "id": "UP",
     "name": "Pan up",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "k" },
       { "input_method": "keyboard_any", "key": "UP" },
-      { "input_method": "keyboard_any", "key": "8" },
       { "input_method": "keyboard_code", "key": "KEYPAD_8" },
       { "input_method": "gamepad", "key": "JOY_UP" }
     ]
@@ -130,9 +124,7 @@
     "id": "DOWN",
     "name": "Pan down",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "j" },
       { "input_method": "keyboard_any", "key": "DOWN" },
-      { "input_method": "keyboard_any", "key": "2" },
       { "input_method": "keyboard_code", "key": "KEYPAD_2" },
       { "input_method": "gamepad", "key": "JOY_DOWN" }
     ]
@@ -183,9 +175,7 @@
     "id": "LEFT",
     "name": "Pan left",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "h" },
       { "input_method": "keyboard_any", "key": "LEFT" },
-      { "input_method": "keyboard_any", "key": "4" },
       { "input_method": "keyboard_code", "key": "KEYPAD_4" },
       { "input_method": "gamepad", "key": "JOY_LEFT" }
     ]
@@ -236,9 +226,7 @@
     "id": "RIGHT",
     "name": "Pan right",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "l" },
       { "input_method": "keyboard_any", "key": "RIGHT" },
-      { "input_method": "keyboard_any", "key": "6" },
       { "input_method": "keyboard_code", "key": "KEYPAD_6" },
       { "input_method": "gamepad", "key": "JOY_RIGHT" }
     ]
@@ -289,8 +277,6 @@
     "id": "LEFTUP",
     "name": "Pan up-left",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "y" },
-      { "input_method": "keyboard_any", "key": "7" },
       { "input_method": "keyboard_code", "key": "KEYPAD_7" },
       { "input_method": "gamepad", "key": "JOY_LEFTUP" }
     ]
@@ -338,8 +324,6 @@
     "id": "RIGHTUP",
     "name": "Pan up-right",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "u" },
-      { "input_method": "keyboard_any", "key": "9" },
       { "input_method": "keyboard_code", "key": "KEYPAD_9" },
       { "input_method": "gamepad", "key": "JOY_RIGHTUP" }
     ]
@@ -387,8 +371,6 @@
     "id": "LEFTDOWN",
     "name": "Pan down-left",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "b" },
-      { "input_method": "keyboard_any", "key": "1" },
       { "input_method": "keyboard_code", "key": "KEYPAD_1" },
       { "input_method": "gamepad", "key": "JOY_LEFTDOWN" }
     ]
@@ -436,8 +418,6 @@
     "id": "RIGHTDOWN",
     "name": "Pan down-right",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "n" },
-      { "input_method": "keyboard_any", "key": "3" },
       { "input_method": "keyboard_code", "key": "KEYPAD_3" },
       { "input_method": "gamepad", "key": "JOY_RIGHTDOWN" }
     ]
@@ -543,7 +523,6 @@
     "category": "PICKUP",
     "name": "Previous item",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "k" },
       { "input_method": "keyboard_any", "key": "UP" },
       { "input_method": "gamepad", "key": "JOY_UP" }
     ]
@@ -554,7 +533,6 @@
     "category": "PICKUP",
     "name": "Next item",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "j" },
       { "input_method": "keyboard_any", "key": "DOWN" },
       { "input_method": "gamepad", "key": "JOY_DOWN" }
     ]
@@ -565,7 +543,6 @@
     "category": "PICKUP",
     "name": "Unmark selected item",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "h" },
       { "input_method": "keyboard_any", "key": "LEFT" },
       { "input_method": "gamepad", "key": "JOY_LEFT" }
     ]
@@ -576,7 +553,6 @@
     "category": "PICKUP",
     "name": "Mark selected item",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "l" },
       { "input_method": "keyboard_any", "key": "RIGHT" },
       { "input_method": "gamepad", "key": "JOY_RIGHT" }
     ]
@@ -771,14 +747,7 @@
     "id": "QUIT",
     "category": "AUTO_PICKUP",
     "name": "Quit",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -898,14 +867,7 @@
     "id": "QUIT",
     "category": "SAFEMODE",
     "name": "Quit",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1017,9 +979,6 @@
     "id": "FILTER",
     "name": "Filter",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "f" },
-      { "input_method": "keyboard_char", "key": "F" },
-      { "input_method": "keyboard_code", "key": "f", "mod": [ "shift" ] },
       { "input_method": "keyboard_any", "key": "/" },
       { "input_method": "keyboard_code", "key": "KEYPAD_DIVIDE" }
     ]
@@ -1028,11 +987,7 @@
     "type": "keybinding",
     "id": "RESET_FILTER",
     "name": "Reset filter",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "r" },
-      { "input_method": "keyboard_char", "key": "R" },
-      { "input_method": "keyboard_code", "key": "r", "mod": [ "shift" ] }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "BACKSPACE" } ]
   },
   {
     "type": "keybinding",
@@ -1151,10 +1106,32 @@
   },
   {
     "type": "keybinding",
+    "id": "LEVEL_UP",
+    "category": "TARGET",
+    "name": "Go up",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "<" },
+      { "input_method": "keyboard_code", "key": ",", "mod": [ "shift" ] }
+    ]
+  },
+  {
+    "type": "keybinding",
     "id": "LEVEL_DOWN",
     "name": "Go down",
     "bindings": [
       { "input_method": "keyboard_any", "key": "NPAGE" },
+      { "input_method": "keyboard_char", "key": ">" },
+      { "input_method": "keyboard_code", "key": ".", "mod": [ "shift" ] }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEVEL_DOWN",
+    "category": "TARGET",
+    "name": "Go down",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
       { "input_method": "keyboard_char", "key": ">" },
       { "input_method": "keyboard_code", "key": ".", "mod": [ "shift" ] }
     ]
@@ -1230,7 +1207,33 @@
     "type": "keybinding",
     "id": "CONFIRM",
     "name": "Confirm choice",
-    "bindings": [ { "input_method": "keyboard_any", "key": "RETURN" }, { "input_method": "keyboard_any", "key": "KEYPAD_ENTER" } ]
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "RETURN" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_ENTER" },
+      { "input_method": "keyboard_any", "key": "SPACE" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "CONFIRM",
+    "category": "INVENTORY",
+    "name": "Confirm choice",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "RETURN" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_ENTER" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "CONFIRM",
+    "category": "OVERMAP_EDITOR",
+    "name": "Confirm choice",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "RETURN" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_ENTER" }
+    ]
   },
   {
     "type": "keybinding",
@@ -1289,28 +1292,14 @@
     "id": "QUIT",
     "category": "MODMANAGER_DIALOG",
     "name": "Quit",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
     "id": "QUIT",
     "category": "OPTIONS",
     "name": "Quit",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1340,14 +1329,7 @@
     "id": "WORLDGEN_CONFIRM.QUIT",
     "category": "WORLDGEN_CONFIRM_DIALOG",
     "name": "Exit worldgen screen",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1409,28 +1391,14 @@
     "id": "QUIT",
     "category": "DISPLAY_HELP",
     "name": "Quit",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
     "id": "QUIT",
     "category": "SCROLLABLE_TEXT",
     "name": "Quit",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1632,26 +1600,13 @@
     "id": "QUIT",
     "name": "Close map",
     "category": "OVERMAP",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "m" },
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
     "id": "QUIT",
     "name": "Exit screen",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1659,12 +1614,7 @@
     "category": "DEFAULTMODE",
     "name": "Exit screen",
     "//": "WASD + QEZC movement scheme (web fork).",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1672,12 +1622,7 @@
     "category": "LOOK",
     "name": "Exit screen",
     "//": "WASD + QEZC movement scheme (web fork).",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1685,12 +1630,7 @@
     "category": "TARGET",
     "name": "Exit screen",
     "//": "WASD + QEZC movement scheme (web fork).",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1866,14 +1806,7 @@
     "id": "QUIT",
     "category": "PICK_WORLD_DIALOG",
     "name": "Quit",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -1951,13 +1884,13 @@
     "type": "keybinding",
     "id": "CHANGE_GENDER",
     "name": "Change gender",
-    "bindings": [ { "input_method": "keyboard_char", "key": "@" }, { "input_method": "keyboard_code", "key": "2", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "g" } ]
   },
   {
     "type": "keybinding",
     "id": "CHANGE_OUTFIT",
     "name": "Change outfit",
-    "bindings": [ { "input_method": "keyboard_char", "key": "$" }, { "input_method": "keyboard_code", "key": "4", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "o" } ]
   },
   {
     "type": "keybinding",
@@ -1997,21 +1930,27 @@
     "id": "SAVE_TEMPLATE",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Save template",
-    "bindings": [ { "input_method": "keyboard_char", "key": "!" }, { "input_method": "keyboard_code", "key": "1", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "t" } ]
   },
   {
     "type": "keybinding",
     "id": "REROLL_CHARACTER",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Reroll random character",
-    "bindings": [ { "input_method": "keyboard_char", "key": "%" }, { "input_method": "keyboard_code", "key": "5", "mod": [ "shift" ] } ]
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "R" },
+      { "input_method": "keyboard_code", "key": "r", "mod": [ "shift" ] }
+    ]
   },
   {
     "type": "keybinding",
     "id": "REROLL_CHARACTER_WITH_SCENARIO",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Reroll random character with scenario",
-    "bindings": [ { "input_method": "keyboard_char", "key": "^" }, { "input_method": "keyboard_code", "key": "6", "mod": [ "shift" ] } ]
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "A" },
+      { "input_method": "keyboard_code", "key": "a", "mod": [ "shift" ] }
+    ]
   },
   {
     "type": "keybinding",
@@ -2025,46 +1964,45 @@
     "id": "RANDOMIZE_CHAR_DESCRIPTION",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Pick random character description",
-    "bindings": [
-      { "input_method": "keyboard_char", "key": "*" },
-      { "input_method": "keyboard_code", "key": "KEYPAD_MULTIPLY" },
-      { "input_method": "keyboard_code", "key": "8", "mod": [ "shift" ] }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "r" } ]
   },
   {
     "type": "keybinding",
     "id": "CHANGE_START_OF_CATACLYSM",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Change Cataclysm start date",
-    "bindings": [ { "input_method": "keyboard_char", "key": "#" }, { "input_method": "keyboard_code", "key": "3", "mod": [ "shift" ] } ]
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "D" },
+      { "input_method": "keyboard_code", "key": "d", "mod": [ "shift" ] }
+    ]
   },
   {
     "type": "keybinding",
     "id": "CHANGE_START_OF_GAME",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Change game start date",
-    "bindings": [ { "input_method": "keyboard_char", "key": "&" }, { "input_method": "keyboard_code", "key": "7", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "d" } ]
   },
   {
     "type": "keybinding",
     "id": "RESET_CALENDAR",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Reset scenario calendar",
-    "bindings": [ { "input_method": "keyboard_char", "key": "~" }, { "input_method": "keyboard_code", "key": "`", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "u" } ]
   },
   {
     "type": "keybinding",
     "id": "CHOOSE_CITY",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Choose character starting city",
-    "bindings": [ { "input_method": "keyboard_char", "key": "C" }, { "input_method": "keyboard_code", "key": "c", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "c" } ]
   },
   {
     "type": "keybinding",
     "id": "CHOOSE_LOCATION",
     "category": "NEW_CHAR_DESCRIPTION",
     "name": "Choose character starting location",
-    "bindings": [ { "input_method": "keyboard_any", "key": "/" }, { "input_method": "keyboard_code", "key": "KEYPAD_DIVIDE" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "l" } ]
   },
   {
     "type": "keybinding",
@@ -2086,33 +2024,21 @@
     "id": "RANDOMIZE",
     "category": "NEW_CHAR_PROFESSIONS",
     "name": "Randomize profession",
-    "bindings": [
-      { "input_method": "keyboard_char", "key": "*" },
-      { "input_method": "keyboard_code", "key": "KEYPAD_MULTIPLY" },
-      { "input_method": "keyboard_code", "key": "8", "mod": [ "shift" ] }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "r" } ]
   },
   {
     "type": "keybinding",
     "id": "RANDOMIZE",
     "category": "NEW_CHAR_TRAITS",
     "name": "Randomize trait",
-    "bindings": [
-      { "input_method": "keyboard_char", "key": "*" },
-      { "input_method": "keyboard_code", "key": "KEYPAD_MULTIPLY" },
-      { "input_method": "keyboard_code", "key": "8", "mod": [ "shift" ] }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "r" } ]
   },
   {
     "type": "keybinding",
     "id": "RANDOMIZE",
     "category": "NEW_CHAR_SCENARIOS",
     "name": "Randomize scenario",
-    "bindings": [
-      { "input_method": "keyboard_char", "key": "*" },
-      { "input_method": "keyboard_code", "key": "KEYPAD_MULTIPLY" },
-      { "input_method": "keyboard_code", "key": "8", "mod": [ "shift" ] }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "r" } ]
   },
   {
     "type": "keybinding",
@@ -2126,21 +2052,24 @@
     "id": "CHANGE_START_OF_CATACLYSM",
     "category": "NEW_CHAR_SCENARIOS",
     "name": "Change cataclysm start date",
-    "bindings": [ { "input_method": "keyboard_char", "key": "#" }, { "input_method": "keyboard_code", "key": "3", "mod": [ "shift" ] } ]
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "D" },
+      { "input_method": "keyboard_code", "key": "d", "mod": [ "shift" ] }
+    ]
   },
   {
     "type": "keybinding",
     "id": "CHANGE_START_OF_GAME",
     "category": "NEW_CHAR_SCENARIOS",
     "name": "Change game start date",
-    "bindings": [ { "input_method": "keyboard_char", "key": "&" }, { "input_method": "keyboard_code", "key": "7", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "d" } ]
   },
   {
     "type": "keybinding",
     "id": "RESET_CALENDAR",
     "category": "NEW_CHAR_SCENARIOS",
     "name": "Reset scenario calendar",
-    "bindings": [ { "input_method": "keyboard_char", "key": "~" }, { "input_method": "keyboard_code", "key": "`", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "u" } ]
   },
   {
     "type": "keybinding",
@@ -3793,7 +3722,6 @@
     "category": "BIONICS",
     "name": "Move cursor up",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "8" },
       { "input_method": "keyboard_code", "key": "KEYPAD_8" },
       { "input_method": "keyboard_any", "key": "UP" },
       { "input_method": "gamepad", "key": "JOY_UP" }
@@ -3806,7 +3734,6 @@
     "name": "Move cursor down",
     "bindings": [
       { "input_method": "keyboard_any", "key": "DOWN" },
-      { "input_method": "keyboard_any", "key": "2" },
       { "input_method": "keyboard_code", "key": "KEYPAD_2" },
       { "input_method": "gamepad", "key": "JOY_DOWN" }
     ]
@@ -3831,7 +3758,6 @@
     "category": "MUTATIONS",
     "name": "Pan up",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "8" },
       { "input_method": "keyboard_code", "key": "KEYPAD_8" },
       { "input_method": "keyboard_any", "key": "UP" },
       { "input_method": "gamepad", "key": "JOY_UP" }
@@ -3844,7 +3770,6 @@
     "name": "Pan down",
     "bindings": [
       { "input_method": "keyboard_any", "key": "DOWN" },
-      { "input_method": "keyboard_any", "key": "2" },
       { "input_method": "keyboard_code", "key": "KEYPAD_2" },
       { "input_method": "gamepad", "key": "JOY_DOWN" }
     ]
@@ -4077,7 +4002,6 @@
     "category": "ADVANCED_INVENTORY",
     "name": "Pan up",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "k" },
       { "input_method": "keyboard_any", "key": "UP" },
       { "input_method": "gamepad", "key": "JOY_UP" }
     ]
@@ -4088,7 +4012,6 @@
     "category": "ADVANCED_INVENTORY",
     "name": "Pan down",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "j" },
       { "input_method": "keyboard_any", "key": "DOWN" },
       { "input_method": "gamepad", "key": "JOY_DOWN" }
     ]
@@ -4099,7 +4022,6 @@
     "category": "ADVANCED_INVENTORY",
     "name": "Select left inventory",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "h" },
       { "input_method": "keyboard_any", "key": "LEFT" },
       { "input_method": "gamepad", "key": "JOY_LEFT" }
     ]
@@ -4110,7 +4032,6 @@
     "category": "ADVANCED_INVENTORY",
     "name": "Select right inventory",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "l" },
       { "input_method": "keyboard_any", "key": "RIGHT" },
       { "input_method": "gamepad", "key": "JOY_RIGHT" }
     ]
@@ -4214,9 +4135,8 @@
     "category": "INVENTORY",
     "name": "Select/unselect highlighted item",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "l" },
+      { "input_method": "keyboard_any", "key": "SPACE" },
       { "input_method": "keyboard_any", "key": "RIGHT" },
-      { "input_method": "keyboard_any", "key": "6" },
       { "input_method": "keyboard_code", "key": "KEYPAD_6" },
       { "input_method": "gamepad", "key": "JOY_RIGHT" }
     ]
@@ -4259,9 +4179,8 @@
     "category": "INVENTORY",
     "name": "Next column",
     "bindings": [
-      { "input_method": "keyboard_any", "key": "h" },
+      { "input_method": "keyboard_any", "key": "TAB" },
       { "input_method": "keyboard_any", "key": "LEFT" },
-      { "input_method": "keyboard_any", "key": "4" },
       { "input_method": "keyboard_code", "key": "KEYPAD_4" },
       { "input_method": "gamepad", "key": "JOY_LEFT" }
     ]
@@ -4510,14 +4429,7 @@
     "id": "QUIT",
     "category": "COLORS",
     "name": "Quit",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "q" },
-      { "input_method": "keyboard_char", "key": "Q" },
-      { "input_method": "keyboard_code", "key": "q", "mod": [ "shift" ] },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
@@ -4771,13 +4683,7 @@
     "id": "QUIT",
     "category": "POPUP_WAIT",
     "name": "Cancel popup",
-    "bindings": [
-      { "input_method": "keyboard_any", "key": "ESC" },
-      { "input_method": "keyboard_any", "key": "SPACE" },
-      { "input_method": "keyboard_any", "key": "RETURN" },
-      { "input_method": "keyboard_any", "key": "KEYPAD_ENTER" },
-      { "input_method": "mouse", "key": "MOUSE_RIGHT" }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "ESC" } ]
   },
   {
     "type": "keybinding",
