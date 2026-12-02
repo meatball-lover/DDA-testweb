@@ -28,7 +28,40 @@ This fork changes DDA's default keys so every screen follows the same rules.
 | l | drop |
 | j | close door |
 | x | look around |
+| Enter | action menu: every action, by category |
+| Esc | main menu |
+| i | inventory |
+| g | pick up |
+| r / R | reload / read |
+| f / t | fire / throw |
+| E | eat or drink |
+| W / T | wear / take off |
+| b | craft |
+| H | construction (hammer) |
+| n | sleep (nap) |
+| . / , | wait one turn / wait longer |
+| y | movement mode: walk, run, crouch, prone |
+| P | character sheet |
+| L | message log |
+| m | world map |
+| < / > | stairs up / down |
+| = / - | zoom in / out |
+| Tab | attack nearest enemy |
 | 1 / 2 / 3 | aim levels while aiming |
+
+Rarely used actions (body status, mutations, factions, diary, spells...) are in the
+Enter action menu.
+
+## World map (m)
+
+| Key | Does |
+|---|---|
+| W A S D, Q E Z C | pan |
+| = / - | zoom |
+| r | weather overlay |
+| t | center on travel target |
+| W / g | choose / go to travel destination |
+| / | search |
 
 ## Character creation
 
@@ -52,4 +85,7 @@ The scripts in `tools/web_fork/` rewrite `data/raw/keybindings.json` and are saf
 
 - `house_rules.py`: the global rules above
 - `chargen.py`: character creation
+- `main_game.py`: in-world layout
+- `screens.py`: per-screen fixes (world map, construction)
+- `apply_all.sh`: rebuilds the whole file from upstream 0.I plus all of the above
 - `audit.py <repo>`: checks all screens for key conflicts, extra close keys, symbol-only keys and vi-key navigation

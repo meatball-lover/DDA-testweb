@@ -81,6 +81,19 @@
   {
     "type": "keybinding",
     "id": "UP",
+    "category": "OVERMAP",
+    "name": "Pan up",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "w" },
+      { "input_method": "keyboard_any", "key": "UP" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_8" },
+      { "input_method": "gamepad", "key": "JOY_UP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "UP",
     "category": "DEFAULTMODE",
     "name": "Pan up",
     "//": "WASD + QEZC movement scheme (web fork).",
@@ -124,6 +137,19 @@
     "id": "DOWN",
     "name": "Pan down",
     "bindings": [
+      { "input_method": "keyboard_any", "key": "DOWN" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_2" },
+      { "input_method": "gamepad", "key": "JOY_DOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "DOWN",
+    "category": "OVERMAP",
+    "name": "Pan down",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "s" },
       { "input_method": "keyboard_any", "key": "DOWN" },
       { "input_method": "keyboard_code", "key": "KEYPAD_2" },
       { "input_method": "gamepad", "key": "JOY_DOWN" }
@@ -175,6 +201,19 @@
     "id": "LEFT",
     "name": "Pan left",
     "bindings": [
+      { "input_method": "keyboard_any", "key": "LEFT" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_4" },
+      { "input_method": "gamepad", "key": "JOY_LEFT" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFT",
+    "category": "OVERMAP",
+    "name": "Pan left",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "a" },
       { "input_method": "keyboard_any", "key": "LEFT" },
       { "input_method": "keyboard_code", "key": "KEYPAD_4" },
       { "input_method": "gamepad", "key": "JOY_LEFT" }
@@ -226,6 +265,19 @@
     "id": "RIGHT",
     "name": "Pan right",
     "bindings": [
+      { "input_method": "keyboard_any", "key": "RIGHT" },
+      { "input_method": "keyboard_code", "key": "KEYPAD_6" },
+      { "input_method": "gamepad", "key": "JOY_RIGHT" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHT",
+    "category": "OVERMAP",
+    "name": "Pan right",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "d" },
       { "input_method": "keyboard_any", "key": "RIGHT" },
       { "input_method": "keyboard_code", "key": "KEYPAD_6" },
       { "input_method": "gamepad", "key": "JOY_RIGHT" }
@@ -277,6 +329,18 @@
     "id": "LEFTUP",
     "name": "Pan up-left",
     "bindings": [
+      { "input_method": "keyboard_code", "key": "KEYPAD_7" },
+      { "input_method": "gamepad", "key": "JOY_LEFTUP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFTUP",
+    "category": "OVERMAP",
+    "name": "Pan up-left",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "q" },
       { "input_method": "keyboard_code", "key": "KEYPAD_7" },
       { "input_method": "gamepad", "key": "JOY_LEFTUP" }
     ]
@@ -324,6 +388,18 @@
     "id": "RIGHTUP",
     "name": "Pan up-right",
     "bindings": [
+      { "input_method": "keyboard_code", "key": "KEYPAD_9" },
+      { "input_method": "gamepad", "key": "JOY_RIGHTUP" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHTUP",
+    "category": "OVERMAP",
+    "name": "Pan up-right",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "e" },
       { "input_method": "keyboard_code", "key": "KEYPAD_9" },
       { "input_method": "gamepad", "key": "JOY_RIGHTUP" }
     ]
@@ -371,6 +447,18 @@
     "id": "LEFTDOWN",
     "name": "Pan down-left",
     "bindings": [
+      { "input_method": "keyboard_code", "key": "KEYPAD_1" },
+      { "input_method": "gamepad", "key": "JOY_LEFTDOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "LEFTDOWN",
+    "category": "OVERMAP",
+    "name": "Pan down-left",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "z" },
       { "input_method": "keyboard_code", "key": "KEYPAD_1" },
       { "input_method": "gamepad", "key": "JOY_LEFTDOWN" }
     ]
@@ -418,6 +506,18 @@
     "id": "RIGHTDOWN",
     "name": "Pan down-right",
     "bindings": [
+      { "input_method": "keyboard_code", "key": "KEYPAD_3" },
+      { "input_method": "gamepad", "key": "JOY_RIGHTDOWN" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "RIGHTDOWN",
+    "category": "OVERMAP",
+    "name": "Pan down-right",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "c" },
       { "input_method": "keyboard_code", "key": "KEYPAD_3" },
       { "input_method": "gamepad", "key": "JOY_RIGHTDOWN" }
     ]
@@ -1510,7 +1610,7 @@
     "id": "TOGGLE_OVERMAP_WEATHER",
     "category": "OVERMAP",
     "name": "Toggle visible weather",
-    "bindings": [ { "input_method": "keyboard_any", "key": "w" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "r" } ]
   },
   {
     "type": "keybinding",
@@ -1538,35 +1638,35 @@
     "id": "PLACE_TERRAIN",
     "category": "OVERMAP",
     "name": "Place overmap terrain",
-    "bindings": [ { "input_method": "keyboard_any", "key": "t" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "1" } ]
   },
   {
     "type": "keybinding",
     "id": "PLACE_SPECIAL",
     "category": "OVERMAP",
     "name": "Place overmap special",
-    "bindings": [ { "input_method": "keyboard_any", "key": "s" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "2" } ]
   },
   {
     "type": "keybinding",
     "id": "SET_SPECIAL_ARGS",
     "category": "OVERMAP",
     "name": "Set overmap special arguments",
-    "bindings": [ { "input_method": "keyboard_any", "key": "a" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "3" } ]
   },
   {
     "type": "keybinding",
     "id": "LONG_TELEPORT",
     "category": "OVERMAP",
     "name": "Teleport to cursor",
-    "bindings": [ { "input_method": "keyboard_any", "key": "d" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "4" } ]
   },
   {
     "type": "keybinding",
     "id": "REVEAL_MAP",
     "category": "OVERMAP",
     "name": "Reveal map",
-    "bindings": [ { "input_method": "keyboard_any", "key": "r" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "5" } ]
   },
   {
     "type": "keybinding",
@@ -1649,6 +1749,14 @@
     "id": "CENTER_ON_DESTINATION",
     "name": "Center on destination",
     "bindings": [ { "input_method": "keyboard_any", "key": "c" } ]
+  },
+  {
+    "type": "keybinding",
+    "id": "CENTER_ON_DESTINATION",
+    "category": "OVERMAP",
+    "name": "Center on destination",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [ { "input_method": "keyboard_any", "key": "t" } ]
   },
   {
     "type": "keybinding",
@@ -2301,7 +2409,7 @@
     "id": "TOGGLE_UNAVAILABLE_CONSTRUCTIONS",
     "category": "CONSTRUCTION",
     "name": "Toggle unavailable constructions",
-    "bindings": [ { "input_method": "keyboard_any", "key": ";" } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "u" } ]
   },
   {
     "type": "keybinding",
@@ -2843,7 +2951,7 @@
     "name": "Swap inventory letters",
     "category": "DEFAULTMODE",
     "id": "organize",
-    "bindings": [ { "input_method": "keyboard_any", "key": "=" } ]
+    "bindings": [  ]
   },
   {
     "type": "keybinding",
@@ -3044,24 +3152,21 @@
     "name": "Wait for several minutes",
     "category": "DEFAULTMODE",
     "id": "wait",
-    "bindings": [
-      { "input_method": "keyboard_char", "key": "|" },
-      { "input_method": "keyboard_code", "key": "\\", "mod": [ "shift" ] }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "," } ]
   },
   {
     "type": "keybinding",
     "name": "Craft items",
     "category": "DEFAULTMODE",
     "id": "craft",
-    "bindings": [ { "input_method": "keyboard_char", "key": "&" }, { "input_method": "keyboard_code", "key": "7", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "b" } ]
   },
   {
     "type": "keybinding",
     "name": "Recraft last recipe",
     "category": "DEFAULTMODE",
     "id": "recraft",
-    "bindings": [ { "input_method": "keyboard_any", "key": "-" }, { "input_method": "keyboard_code", "key": "KEYPAD_MINUS" } ]
+    "bindings": [  ]
   },
   {
     "type": "keybinding",
@@ -3069,9 +3174,8 @@
     "category": "DEFAULTMODE",
     "id": "construct",
     "bindings": [
-      { "input_method": "keyboard_char", "key": "*" },
-      { "input_method": "keyboard_code", "key": "KEYPAD_MULTIPLY" },
-      { "input_method": "keyboard_code", "key": "8", "mod": [ "shift" ] }
+      { "input_method": "keyboard_char", "key": "H" },
+      { "input_method": "keyboard_code", "key": "h", "mod": [ "shift" ] }
     ]
   },
   {
@@ -3086,7 +3190,7 @@
     "name": "Sleep",
     "category": "DEFAULTMODE",
     "id": "sleep",
-    "bindings": [ { "input_method": "keyboard_char", "key": "$" }, { "input_method": "keyboard_code", "key": "4", "mod": [ "shift" ] } ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "n" } ]
   },
   {
     "type": "keybinding",
@@ -3150,7 +3254,10 @@
     "name": "View player info",
     "category": "DEFAULTMODE",
     "id": "player_data",
-    "bindings": [ { "input_method": "keyboard_char", "key": "@" }, { "input_method": "keyboard_code", "key": "2", "mod": [ "shift" ] } ]
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "P" },
+      { "input_method": "keyboard_code", "key": "p", "mod": [ "shift" ] }
+    ]
   },
   {
     "type": "keybinding",
@@ -3196,7 +3303,10 @@
     "name": "View message log",
     "category": "DEFAULTMODE",
     "id": "messages",
-    "bindings": [ { "input_method": "keyboard_char", "key": "P" }, { "input_method": "keyboard_code", "key": "p", "mod": [ "shift" ] } ]
+    "bindings": [
+      { "input_method": "keyboard_char", "key": "L" },
+      { "input_method": "keyboard_code", "key": "l", "mod": [ "shift" ] }
+    ]
   },
   {
     "type": "keybinding",
@@ -3214,10 +3324,24 @@
   {
     "type": "keybinding",
     "id": "zoom_in",
+    "category": "OVERMAP",
+    "name": "Zoom in",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "=" },
+      { "input_method": "gamepad", "key": "JOY_30" }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "zoom_in",
     "category": "DEFAULTMODE",
     "name": "Zoom in",
     "//": "WASD + QEZC movement scheme (web fork).",
-    "bindings": [ { "input_method": "gamepad", "key": "JOY_30" } ]
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "=" },
+      { "input_method": "gamepad", "key": "JOY_30" }
+    ]
   },
   {
     "type": "keybinding",
@@ -3240,6 +3364,30 @@
     "name": "Zoom out",
     "id": "zoom_out",
     "bindings": [ { "input_method": "keyboard_char", "key": "Z" }, { "input_method": "keyboard_code", "key": "z", "mod": [ "shift" ] } ]
+  },
+  {
+    "type": "keybinding",
+    "id": "zoom_out",
+    "category": "OVERMAP",
+    "name": "Zoom out",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "-" },
+      { "input_method": "keyboard_char", "key": "Z" },
+      { "input_method": "keyboard_code", "key": "z", "mod": [ "shift" ] }
+    ]
+  },
+  {
+    "type": "keybinding",
+    "id": "zoom_out",
+    "category": "DEFAULTMODE",
+    "name": "Zoom out",
+    "//": "House rules (web fork): see doc/WEB_FORK_CONTROLS.md",
+    "bindings": [
+      { "input_method": "keyboard_any", "key": "-" },
+      { "input_method": "keyboard_char", "key": "Z" },
+      { "input_method": "keyboard_code", "key": "z", "mod": [ "shift" ] }
+    ]
   },
   {
     "type": "keybinding",
@@ -3582,10 +3730,7 @@
     "name": "Movement mode menu",
     "category": "DEFAULTMODE",
     "id": "open_movement",
-    "bindings": [
-      { "input_method": "keyboard_char", "key": "\"" },
-      { "input_method": "keyboard_code", "key": "'", "mod": [ "shift" ] }
-    ]
+    "bindings": [ { "input_method": "keyboard_any", "key": "y" } ]
   },
   {
     "type": "keybinding",

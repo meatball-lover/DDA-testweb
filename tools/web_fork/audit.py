@@ -36,7 +36,7 @@ HELPERS = {
     'register_navigate_ui_list': ['UP', 'DOWN', 'SCROLL_UP', 'SCROLL_DOWN', 'PAGE_UP', 'PAGE_DOWN', 'HOME', 'END'],
     'set_up_tab_navigation': ['PREV_TAB', 'NEXT_TAB', 'SELECT', 'QUIT'],
 }
-WORLD = {'DEFAULTMODE', 'LOOK', 'TARGET'}
+WORLD = {'DEFAULTMODE', 'LOOK', 'TARGET', 'OVERMAP'}
 # Pairs that look like conflicts but are handled by the screen on purpose.
 KNOWN_OK = {
     ('STRING_INPUT', frozenset({'QUIT', 'TEXT.QUIT'})),
@@ -46,7 +46,7 @@ KNOWN_OK = {
 NAV = {'UP', 'DOWN', 'LEFT', 'RIGHT', 'LEFTUP', 'RIGHTUP', 'LEFTDOWN', 'RIGHTDOWN'}
 VI_NUM = set('hjklyubn123456789')
 SYMBOLS = set('!@#$%^&*~`|\\;:\'",<>=+-_[]{}()')
-SHIFTED = dict(zip('1234567890-=[];\',./`', '!@#$%^&*()_+{}:"<>?~'))
+SHIFTED = dict(zip('1234567890-=[];\',./`\\', '!@#$%^&*()_+{}:"<>?~|'))
 IGNORE_KEYS = {'MOUSE_LEFT', 'MOUSE_RIGHT', 'MOUSE_MOVE', 'MOUSE_LEFT_PRESSED', 'SCROLL_UP', 'SCROLL_DOWN'}
 
 
@@ -91,6 +91,10 @@ def screens():
                 if f'{var}.{h}(' in text:
                     acts += hs
             found[name] += acts
+    text = open(f'{repo}/src/overmap_ui.cpp', encoding='utf-8', errors='replace').read()
+    i = text.index('ictxt.register_directions();')
+    chunk = text[i: i + 6000]
+    found['OVERMAP'] += HELPERS['register_directions'] + re.findall(r'ictxt\.register_action\(\s*"([A-Za-z_0-9.]+)"', chunk)
     return {k: list(dict.fromkeys(v)) for k, v in found.items()}
 
 
