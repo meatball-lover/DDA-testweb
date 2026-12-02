@@ -5,6 +5,7 @@
 #include <exception>
 #include <functional>
 #include <locale>
+#include <map>
 #include <optional>
 #include <set>
 #include <sstream>
@@ -108,9 +109,9 @@ bool input_event::operator!=( const input_event &other ) const
 }
 
 static const std::vector<std::pair<keymod_t, translation>> keymod_long_desc = {
-    { keymod_t::ctrl,  to_translation( "key modifier", "CTRL-" ) },
-    { keymod_t::alt,   to_translation( "key modifier", "ALT-" ) },
-    { keymod_t::shift, to_translation( "key modifier", "SHIFT-" ) },
+    { keymod_t::ctrl,  to_translation( "key modifier", "Ctrl+" ) },
+    { keymod_t::alt,   to_translation( "key modifier", "Alt+" ) },
+    { keymod_t::shift, to_translation( "key modifier", "Shift+" ) },
 };
 
 std::string input_event::long_description() const
@@ -689,6 +690,31 @@ int input_manager::get_keycode( const input_event_t inp_type, const std::string 
     return 0;
 }
 
+// Web fork: readable key names on screen ("Shift+Tab", "PgDn", "Enter" instead of
+// BACKTAB, NPAGE, RETURN). Only the displayed text changes; the portable names used in
+// keybindings.json stay the same.
+static std::string friendly_key_name( const std::string &name )
+{
+    static const std::map<std::string, std::string> names = {
+        { "BACKTAB", "Shift+Tab" }, { "TAB", "Tab" }, { "SPACE", "Space" },
+        { "RETURN", "Enter" }, { "ESC", "Esc" }, { "BACKSPACE", "Backspace" },
+        { "DELETE", "Del" }, { "HOME", "Home" }, { "END", "End" }, { "BREAK", "Break" },
+        { "NPAGE", "PgDn" }, { "PPAGE", "PgUp" },
+        { "UP", "Up" }, { "DOWN", "Down" }, { "LEFT", "Left" }, { "RIGHT", "Right" },
+        { "KEYPAD_ENTER", "Num Enter" }, { "KEYPAD_DIVIDE", "Num /" },
+        { "KEYPAD_MULTIPLY", "Num *" }, { "KEYPAD_MINUS", "Num -" },
+        { "KEYPAD_PLUS", "Num +" }, { "KEYPAD_PERIOD", "Num ." },
+    };
+    const auto it = names.find( name );
+    if( it != names.end() ) {
+        return it->second;
+    }
+    if( name.compare( 0, 7, "KEYPAD_" ) == 0 ) {
+        return "Num " + name.substr( 7 );
+    }
+    return pgettext( "key name", name.c_str() );
+}
+
 std::string input_manager::get_keyname( int ch, input_event_t inp_type, bool portable ) const
 {
     const t_key_to_name_map *map = nullptr;
@@ -725,7 +751,7 @@ std::string input_manager::get_keyname( int ch, input_event_t inp_type, bool por
                         if( portable ) {
                             return it->second;
                         } else {
-                            return string_format( pgettext( "control key name", "CTRL+%c" ), ch + 64 );
+                            return string_format( pgettext( "control key name", "Ctrl+%c" ), ch + 64 );
                         }
                     } else if( ch >= char_key_beg && ch <= char_key_end && ch != ' ' ) {
                         // character keys except space need no translation
@@ -741,7 +767,7 @@ std::string input_manager::get_keyname( int ch, input_event_t inp_type, bool por
                 default:
                     break;
             }
-            return portable ? it->second : pgettext( "key name", it->second.c_str() );
+            return portable ? it->second : friendly_key_name( it->second );
         }
     }
     if( portable ) {
