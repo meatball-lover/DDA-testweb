@@ -15,6 +15,10 @@ find web_bundle -name ".DS_Store" -type f -exec rm {} \;
 # Remove obsolete mods.
 echo "Removing obsolete mods..."
 for MOD_DIR in $DATA_DIR/mods/*/ ; do
+    # The tutorial is flagged obsolete only to hide it from the mod list; the Tutorial game mode needs it.
+    if [ "$(basename "$MOD_DIR")" = "dda_tutorial" ]; then
+        continue
+    fi
     if jq -e '.[] | select(.type == "MOD_INFO") | .obsolete' "$MOD_DIR/modinfo.json" >/dev/null; then
         echo "$MOD_DIR is obsolete, excluding from web_bundle..."
         rm -rf $MOD_DIR

@@ -10,7 +10,7 @@
       },
       {
         "id": "LESSON_MOVE",
-        "text": "The character in the center of the screen represents you.  By default, you can move around using the <color_yellow>numpad</color>, <color_yellow>vikeys</color>, or the <color_yellow>arrow keys</color>.\n\nMovement Controls:\nNorth: <keybind:UP>\nSouth: <keybind:DOWN>\nWest: <keybind:LEFT>\nEast: <keybind:RIGHT>\nNorthwest: <keybind:LEFTUP>\nNortheast: <keybind:RIGHTUP>\nSouthwest: <keybind:LEFTDOWN>\nSoutheast: <keybind:RIGHTDOWN>\nWait in place: <keybind:pause>\n\nYou can also use <keybind:SELECT> to select the location you want to move, and then press it again to confirm the movement.\n\nTo continue the tutorial, please move to the door to the east."
+        "text": "The character in the center of the screen represents you.  You move with <color_yellow>W A S D</color>, plus <color_yellow>Q E Z C</color> for diagonals.  The numpad and arrow keys work too.\n\nMovement Controls:\nNorth: <keybind:UP>\nSouth: <keybind:DOWN>\nWest: <keybind:LEFT>\nEast: <keybind:RIGHT>\nNorthwest: <keybind:LEFTUP>\nNortheast: <keybind:RIGHTUP>\nSouthwest: <keybind:LEFTDOWN>\nSoutheast: <keybind:RIGHTDOWN>\nWait in place: <keybind:pause>\n\nYou can also use <keybind:SELECT> to select the location you want to move, and then press it again to confirm the movement.\n\nTo continue the tutorial, please move to the door to the east."
       },
       {
         "id": "LESSON_OPEN",
@@ -130,7 +130,7 @@
       },
       {
         "id": "LESSON_PICKUP_WATER",
-        "text": "From a water source like this, you can fill any containers you might have.  Examine the dispenser by pressing <keybind:examine>.  Next, press <color_yellow>'c'</color> to fill a container, then select the <color_light_cyan>plastic bottle</color> to put the water into.\n\nThe Examine command (<keybind:examine>) can be used for interacting with many types of terrain and furniture.\n\nTo continue the tutorial, please fill the plastic bottle with water, drink a little of it (by pressing <keybind:eat> and selecting <color_light_cyan>clean water</color>), and then move to the corridor to the north."
+        "text": "From a water source like this, you can fill any containers you might have.  Examine the dispenser by pressing <keybind:examine_and_pickup>.  Next, press <color_yellow>'c'</color> to fill a container, then select the <color_light_cyan>plastic bottle</color> to put the water into.\n\nThe Examine command (<keybind:examine_and_pickup>) can be used for interacting with many types of terrain and furniture.\n\nTo continue the tutorial, please fill the plastic bottle with water, drink a little of it (by pressing <keybind:eat> and selecting <color_light_cyan>clean water</color>), and then move to the corridor to the north."
       },
       {
         "id": "LESSON_LOCKED_DOOR",
